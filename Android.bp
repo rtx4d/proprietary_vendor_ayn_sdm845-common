@@ -147,6 +147,7 @@ cc_prebuilt_library_shared {
         },
     },
     compile_multilib: "both",
+    check_elf_files: false,
     relative_install_path: "egl",
     prefer: true,
     soc_specific: true,
@@ -321,6 +322,7 @@ cc_prebuilt_library_shared {
         },
     },
     compile_multilib: "both",
+    check_elf_files: false,
     relative_install_path: "egl",
     prefer: true,
     soc_specific: true,
@@ -458,6 +460,7 @@ cc_prebuilt_library_shared {
         },
     },
     compile_multilib: "both",
+    check_elf_files: false,
     prefer: true,
     soc_specific: true,
 }
@@ -891,6 +894,7 @@ cc_prebuilt_library_shared {
         },
     },
     compile_multilib: "both",
+    check_elf_files: false,
     prefer: true,
     soc_specific: true,
 }
@@ -5318,6 +5322,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/hw/camera.qcom.so",
             ],
             shared_libs: [
+                "libcomparetf2_shim",
                 "libc++",
                 "libcutils",
                 "liblog",
@@ -10137,6 +10142,7 @@ cc_prebuilt_library_shared {
                 "proprietary/system_ext/lib64/libantradio.so",
             ],
             shared_libs: [
+                "libnativehelper_shim",
                 "libnativehelper",
                 "libbase",
                 "libhidlbase",
