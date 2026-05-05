@@ -194,14 +194,12 @@ PRODUCT_PACKAGES += \
     libcdsprpc \
     libdiag \
     libdsutils \
-    libfastrpc_utf_stub \
     libgpudataproducer \
     libgsl \
     libidl \
     libllvm-glnext \
     libllvm-qcom \
     libmdmdetect \
-    libmdsprpc \
     libmmosal_vendor \
     libpvr \
     libqcmaputils \
