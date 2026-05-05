@@ -3563,6 +3563,42 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "android.hardware.sensors@2.0-impl",
+    owner: "ayn",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/android.hardware.sensors@2.0-impl.so",
+            ],
+            shared_libs: [
+                "libhidlbase",
+                "libhidltransport",
+                "libutils",
+                "liblog",
+                "libcutils",
+                "libhardware",
+                "libbase",
+                "android.hardware.sensors@2.0",
+                "libfmq",
+                "libssc",
+                "libsensorslog",
+                "sensors.ssc",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "com.qti.eeprom.truly_cmb433",
     owner: "ayn",
     strip: {
@@ -10886,6 +10922,44 @@ cc_prebuilt_binary {
                 "android.hidl.allocator@1.0",
                 "android.hidl.memory@1.0",
                 "libprotobuf-cpp-full-vendorcompat",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    prefer: true,
+    relative_install_path: "hw",
+    soc_specific: true,
+}
+
+cc_prebuilt_binary {
+    name: "android.hardware.sensors@2.0-service",
+    owner: "ayn",
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/bin/hw/android.hardware.sensors@2.0-service",
+            ],
+            shared_libs: [
+                "liblog",
+                "libcutils",
+                "libbase",
+                "libutils",
+                "libfmq",
+                "libhardware",
+                "libsensorslog",
+                "libssc",
+                "sensors.ssc",
+                "libhidlbase",
+                "libhidltransport",
+                "android.hardware.sensors@2.0",
+                "android.hardware.sensors@2.0-impl",
                 "libc++",
                 "libc",
                 "libm",
