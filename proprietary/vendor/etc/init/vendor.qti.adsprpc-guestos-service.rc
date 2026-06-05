@@ -36,7 +36,7 @@ service vendor.adsprpcd /vendor/bin/adsprpcd
    user system
    group media
 
-service vendor.cdsprpcd /vendor/bin/cdsprpcd
-   class main
-   user system
-   group system
+#service vendor.cdsprpcd /vendor/bin/cdsprpcd
+#   class main
+#   user system
+#   group system

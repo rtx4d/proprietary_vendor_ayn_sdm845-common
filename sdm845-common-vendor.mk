@@ -17,6 +17,24 @@ PRODUCT_COPY_FILES += \
     vendor/ayn/sdm845-common/proprietary/system_ext/etc/permissions/wfd-system-ext-privapp-permissions-qti.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/wfd-system-ext-privapp-permissions-qti.xml \
     vendor/ayn/sdm845-common/proprietary/system_ext/etc/seccomp_policy/wfdservice.policy:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/seccomp_policy/wfdservice.policy \
     vendor/ayn/sdm845-common/proprietary/system_ext/etc/wfdconfigsink.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/wfdconfigsink.xml \
+    vendor/ayn/sdm845-common/proprietary/vendor/etc/acdbdata/MTP/MTP_Bluetooth_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/MTP/MTP_Bluetooth_cal.acdb \
+    vendor/ayn/sdm845-common/proprietary/vendor/etc/acdbdata/MTP/MTP_Codec_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/MTP/MTP_Codec_cal.acdb \
+    vendor/ayn/sdm845-common/proprietary/vendor/etc/acdbdata/MTP/MTP_General_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/MTP/MTP_General_cal.acdb \
+    vendor/ayn/sdm845-common/proprietary/vendor/etc/acdbdata/MTP/MTP_Global_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/MTP/MTP_Global_cal.acdb \
+    vendor/ayn/sdm845-common/proprietary/vendor/etc/acdbdata/MTP/MTP_Handset_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/MTP/MTP_Handset_cal.acdb \
+    vendor/ayn/sdm845-common/proprietary/vendor/etc/acdbdata/MTP/MTP_Hdmi_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/MTP/MTP_Hdmi_cal.acdb \
+    vendor/ayn/sdm845-common/proprietary/vendor/etc/acdbdata/MTP/MTP_Headset_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/MTP/MTP_Headset_cal.acdb \
+    vendor/ayn/sdm845-common/proprietary/vendor/etc/acdbdata/MTP/MTP_Speaker_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/MTP/MTP_Speaker_cal.acdb \
+    vendor/ayn/sdm845-common/proprietary/vendor/etc/acdbdata/MTP/MTP_workspaceFile.qwsp:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/MTP/MTP_workspaceFile.qwsp \
+    vendor/ayn/sdm845-common/proprietary/vendor/etc/acdbdata/QRD/QRD_Bluetooth_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/QRD/QRD_Bluetooth_cal.acdb \
+    vendor/ayn/sdm845-common/proprietary/vendor/etc/acdbdata/QRD/QRD_Codec_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/QRD/QRD_Codec_cal.acdb \
+    vendor/ayn/sdm845-common/proprietary/vendor/etc/acdbdata/QRD/QRD_General_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/QRD/QRD_General_cal.acdb \
+    vendor/ayn/sdm845-common/proprietary/vendor/etc/acdbdata/QRD/QRD_Global_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/QRD/QRD_Global_cal.acdb \
+    vendor/ayn/sdm845-common/proprietary/vendor/etc/acdbdata/QRD/QRD_Handset_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/QRD/QRD_Handset_cal.acdb \
+    vendor/ayn/sdm845-common/proprietary/vendor/etc/acdbdata/QRD/QRD_Hdmi_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/QRD/QRD_Hdmi_cal.acdb \
+    vendor/ayn/sdm845-common/proprietary/vendor/etc/acdbdata/QRD/QRD_Headset_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/QRD/QRD_Headset_cal.acdb \
+    vendor/ayn/sdm845-common/proprietary/vendor/etc/acdbdata/QRD/QRD_Speaker_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/QRD/QRD_Speaker_cal.acdb \
+    vendor/ayn/sdm845-common/proprietary/vendor/etc/acdbdata/QRD/QRD_workspaceFile.qwsp:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/QRD/QRD_workspaceFile.qwsp \
     vendor/ayn/sdm845-common/proprietary/vendor/etc/acdbdata/TREBLE/TREBLE_Bluetooth_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/TREBLE/TREBLE_Bluetooth_cal.acdb \
     vendor/ayn/sdm845-common/proprietary/vendor/etc/acdbdata/TREBLE/TREBLE_Codec_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/TREBLE/TREBLE_Codec_cal.acdb \
     vendor/ayn/sdm845-common/proprietary/vendor/etc/acdbdata/TREBLE/TREBLE_General_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/TREBLE/TREBLE_General_cal.acdb \
@@ -44,10 +62,8 @@ PRODUCT_COPY_FILES += \
     vendor/ayn/sdm845-common/proprietary/vendor/etc/init/vendor.qti.hardware.sensorscalibrate@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.sensorscalibrate@1.0-service.rc \
     vendor/ayn/sdm845-common/proprietary/vendor/etc/init/vendor.qti.hardware.tui_comm@1.0-service-qti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.tui_comm@1.0-service-qti.rc \
     vendor/ayn/sdm845-common/proprietary/vendor/etc/init/vppservice.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vppservice.rc \
-    vendor/ayn/sdm845-common/proprietary/vendor/etc/lowi.conf:$(TARGET_COPY_OUT_VENDOR)/etc/lowi.conf \
     vendor/ayn/sdm845-common/proprietary/vendor/etc/msm_irqbalance.conf:$(TARGET_COPY_OUT_VENDOR)/etc/msm_irqbalance.conf \
     vendor/ayn/sdm845-common/proprietary/vendor/etc/permissions/vendor-qti-hardware-sensorscalibrate.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/vendor-qti-hardware-sensorscalibrate.xml \
-    vendor/ayn/sdm845-common/proprietary/vendor/etc/sap.conf:$(TARGET_COPY_OUT_VENDOR)/etc/sap.conf \
     vendor/ayn/sdm845-common/proprietary/vendor/etc/scve/facereco/gModel.dat:$(TARGET_COPY_OUT_VENDOR)/etc/scve/facereco/gModel.dat \
     vendor/ayn/sdm845-common/proprietary/vendor/etc/sec_config:$(TARGET_COPY_OUT_VENDOR)/etc/sec_config \
     vendor/ayn/sdm845-common/proprietary/vendor/etc/seccomp_policy/wfdhdcphalservice.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/wfdhdcphalservice.policy \
@@ -123,7 +139,6 @@ PRODUCT_COPY_FILES += \
     vendor/ayn/sdm845-common/proprietary/vendor/etc/thermal_config/thermal-engine-high.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal_config/thermal-engine-high.conf \
     vendor/ayn/sdm845-common/proprietary/vendor/etc/thermal_config/thermal-engine-normal.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal_config/thermal-engine-normal.conf \
     vendor/ayn/sdm845-common/proprietary/vendor/etc/wfdconfig.xml:$(TARGET_COPY_OUT_VENDOR)/etc/wfdconfig.xml \
-    vendor/ayn/sdm845-common/proprietary/vendor/etc/xtwifi.conf:$(TARGET_COPY_OUT_VENDOR)/etc/xtwifi.conf \
     vendor/ayn/sdm845-common/proprietary/vendor/firmware/CAMERA_ICP.elf:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.elf \
     vendor/ayn/sdm845-common/proprietary/vendor/firmware/a630_gmu.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/a630_gmu.bin \
     vendor/ayn/sdm845-common/proprietary/vendor/firmware/a630_sqe.fw:$(TARGET_COPY_OUT_VENDOR)/firmware/a630_sqe.fw \
@@ -366,7 +381,6 @@ PRODUCT_PACKAGES += \
     libcom.qti.chinodeutils \
     libconfigdb \
     libcpion \
-    libdataitems \
     libdisp-aba \
     libdisplayqos \
     libdpmqmihal \
@@ -375,17 +389,11 @@ PRODUCT_PACKAGES += \
     libdsi_netctrl \
     libfastcvdsp_stub \
     libfastcvopt \
-    libgps.utils \
     libhdr_tm \
     libhexagon_nn_stub \
-    libizat_core \
     libkeymasterdeviceutils \
     libkeymasterprovision \
     libkeymasterutils \
-    liblbs_core \
-    libloc_api_v02 \
-    libloc_core \
-    liblowi_client \
     libminkdescriptor \
     libminksocket \
     libmmcamera_faceproc \
@@ -395,10 +403,11 @@ PRODUCT_PACKAGES += \
     libperipheral_client \
     libqcbor \
     libqdi \
-    libqdma_file_agent \
     libqdp \
     libqisl \
+    libqrtr \
     libqseed3 \
+    libqsocket \
     libqtikeymaster4 \
     librpmb \
     libscveBlobDescriptor \
@@ -505,6 +514,7 @@ PRODUCT_PACKAGES += \
     libwfdnative \
     vendor.qti.diaghal@1.0 \
     TimeService \
+    TouchMapping \
     TrustZoneAccessService \
     PowerOffAlarm \
     WfdService \
@@ -530,10 +540,7 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.sensorscalibrate@1.0-service \
     vendor.qti.hardware.tui_comm@1.0-service-qti \
     irsc_util \
-    loc_launcher \
     logdump \
-    lowi-server \
-    mlid \
     mm-pp-dpps \
     msm_irqbalance \
     pd-mapper \
@@ -542,14 +549,15 @@ PRODUCT_PACKAGES += \
     power_off_alarm \
     ppd \
     qseecomd \
+    rmt_storage \
     sensors.qti \
     sscrpcd \
+    tftp_server \
     thermal-engine \
     time_daemon \
     vppservice \
     wfdhdcphalservice \
     wifidisplayhalservice \
-    xtra-daemon \
     dpmd \
     wfdservice
 
