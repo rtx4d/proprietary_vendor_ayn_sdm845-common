@@ -179,13 +179,14 @@ PRODUCT_PACKAGES += \
     libEGL_adreno \
     libGLESv1_CM_adreno \
     libGLESv2_adreno \
-    libQTapGLES \
     libq3dtools_adreno \
     libq3dtools_esx \
-    vulkan.sdm845 \
+    vulkan.adreno \
     libC2D2 \
     libCB \
     libOpenCL \
+    libQSEEComAPI \
+    libVkLayer_q3dtools \
     libadreno_utils \
     libadsp_default_listener \
     libadsprpc \
@@ -195,6 +196,7 @@ PRODUCT_PACKAGES += \
     libdiag \
     libdsutils \
     libfastrpc_utf_stub \
+    libgpudataproducer \
     libgsl \
     libidl \
     libllvm-glnext \
@@ -202,6 +204,7 @@ PRODUCT_PACKAGES += \
     libmdmdetect \
     libmdsprpc \
     libmmosal_vendor \
+    libpvr \
     libqcmaputils \
     libqmi \
     libqmi_cci \
@@ -353,7 +356,6 @@ PRODUCT_PACKAGES += \
     libGPTEE_vendor \
     libGPreqcancel \
     libGPreqcancel_svc \
-    libQSEEComAPI \
     libQTEEConnector_vendor \
     libSecureUILib \
     libStDrvInt \
@@ -553,14 +555,6 @@ PRODUCT_PACKAGES += \
     xtra-daemon \
     dpmd \
     wfdservice
-
-PRODUCT_PACKAGES += \
-    vendor_lib_libEGL_adreno_so \
-    vendor_lib_libGLESv2_adreno_so \
-    vendor_lib_libq3dtools_adreno_so \
-    vendor_lib64_libEGL_adreno_so \
-    vendor_lib64_libGLESv2_adreno_so \
-    vendor_lib64_libq3dtools_adreno_so
 
 PRODUCT_BOOT_JARS += \
     WfdCommon
