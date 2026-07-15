@@ -40,3 +40,4 @@ service vendor.cdsprpcd /vendor/bin/cdsprpcd
    class main
    user system
    group system
+   disabled
